@@ -4,25 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link href="signUp.css" rel="stylesheet">
 </head>
 <body>
-    <div>
-        <div></div>
+    <div class="container">
+        <div>
+            <div class="logo">
+                <img src="odin-lined.png">ODIN
+            </div>
+
+        </div>
         <div>
             <div>
-                <div>This is not a real online service! You know you need something</div>
-                <div>like this in your life to help you realise your deepest dreams.</div>
-                <div>sign up now to get started</div>
-                <div>you know you want to</div>
+                <div class="first">This is not a real online service! You know you need something</div>
+                <div class="second">like this in your life to help you realise your deepest dreams.</div>
+                <div class="third">sign up now to get started</div>
+                <div class="fourth">you know you want to</div>
             </div>
             <div>
-                <div>Let's do this!</div>
-                <form>
-                    <input type="text" name="first-name"><input type="text" name="second-name"><input type="email" name="email"><input type="tel" name="phone-number"><input type="password" name="password"><input type="password" name="password">
+                <h4>Let's do this!</h4>
+                <form id="sign-up">
+                    <label for="f-name">FIRST NAME
+                    <input type="text" name="first-name" id="f-name"></label>
+                    <label for="s-name">SECOND NAME
+                    <input type="text" name="second-name" id="s-name"></label>
+                    <label for="email">EMAIL
+                    <input type="email" name="email" id="email"></label>
+                    <label for="p-number">PHONE NUMBER
+                    <input type="tel" name="phone-number" id="p-number"></label>
+                    <label for="password">PASSWORD
+                    <input type="password" name="password" id="password" minlength="4" maxlength="10"></label>
+                    <label for="c-password">CONFIRM PASSWORD
+                    <input type="password" name="confirm-password" id="c-password" minlength="4" maxlength="10"></label>
                 </form>
             </div>
             <div>
-                <button>create Account</button>
+                <button type="submit" form="sign-up">create Account</button>
             </div>
             <div>Already have an account? <a href="">Log in</a></div>
         </div>
